@@ -11,5 +11,7 @@ Copyright © 2026 Kairoware. Instale e atualize pela App Store do Kairo OS, na s
 | Kairo Game Library | 1.0 | Faz os jogos de Linux rodarem no Kairo OS |
 | Kairo Optimize | 1.0 | Libera espaço e deixa o computador mais rápido |
 | Assistente de Compatibilidade | 1.0 | Abre jogos e programas do Windows e do Linux |
+| Kairo Notas | 1.0 | Anotações que se salvam sozinhas, listas de tarefas e arquivos de texto |
+| Kairo Paint | 1.0 | Desenhe, recorte e escreva em imagens |
 
-Esta pasta é gerada por `codigo/ferramentas/publicar-apps.py`. Não edite à mão: o Kairo OS recusa qualquer arquivo que não combine com a assinatura.
+Esta pasta é gerada por `codigo/ferramentas/publicar-apps.py`. Os pacotes `.kairo` só abrem no Kairo OS, que recusa o que não estiver assinado pela Kairoware.
