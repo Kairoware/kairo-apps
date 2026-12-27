@@ -4,7 +4,7 @@ Copyright © 2026 Kairoware. Instale e atualize pela App Store do Kairo OS, na s
 
 | Aplicativo | Versão | |
 |---|---|---|
-| Arquivos | 1.0 | Suas pastas, discos e a Lixeira |
+| Arquivos | 1.1 | Suas pastas, discos e a Lixeira |
 | Calculadora | 1.0 | Contas, funções científicas, programador e medidas |
 | Terminal | 1.0 | Comandos, com abas e PowerShell |
 | Gerenciador de Tarefas | 1.0 | Veja o que está aberto e quanto cada programa usa |
@@ -13,5 +13,6 @@ Copyright © 2026 Kairoware. Instale e atualize pela App Store do Kairo OS, na s
 | Assistente de Compatibilidade | 1.0 | Abre jogos e programas do Windows e do Linux |
 | Kairo Notas | 1.0 | Anotações que se salvam sozinhas, listas de tarefas e arquivos de texto |
 | Kairo Paint | 1.0 | Desenhe, recorte e escreva em imagens |
+| Kairo IPTV | 1.3.0 | TV ao vivo, filmes e séries das suas listas M3U |
 
 Esta pasta é gerada por `codigo/ferramentas/publicar-apps.py`. Os pacotes `.kairo` só abrem no Kairo OS, que recusa o que não estiver assinado pela Kairoware.
