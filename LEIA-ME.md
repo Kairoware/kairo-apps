@@ -14,6 +14,6 @@ Copyright © 2026 Kairoware. Instale e atualize pela App Store do Kairo OS, na s
 | Kairo Notas | 1.0 | Anotações que se salvam sozinhas, listas de tarefas e arquivos de texto |
 | Kairo Paint | 1.0 | Desenhe, recorte e escreva em imagens |
 | Kairo IPTV | 1.3.0 | TV ao vivo, filmes e séries das suas listas M3U |
-| Kairo Works | 1.1.0 | Texto, planilha, slides, notas e desenho em um só aplicativo |
+| Kairo Works | 1.2.0 | Texto, planilha, slides, notas e desenho em um só aplicativo |
 
 Esta pasta é gerada por `codigo/ferramentas/publicar-apps.py`. Os pacotes `.kairo` só abrem no Kairo OS, que recusa o que não estiver assinado pela Kairoware.
